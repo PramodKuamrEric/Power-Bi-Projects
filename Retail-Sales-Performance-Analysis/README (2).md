@@ -175,7 +175,7 @@ Full DAX code: [KPI and DAX Measures Reference](Documentation/KPI_and_DAX_Measur
 
 ### 1. Executive Sales Overview
 
-<img src="images/01_Executive_Sales_Overview.png" alt="Executive Sales Overview" width="100%">
+<img src="images\01_Executive_Sales_Overview.png" alt="Executive Sales Overview" width="100%">
 
 **KPI cards:** Total Revenue · Net Revenue · Total Profit · Profit Margin · Total Orders · Avg Discount %
 **Charts:** Month by Net Revenue (with a seasonal background for January to December) · Region by Net Revenue · Category by Total Profit
