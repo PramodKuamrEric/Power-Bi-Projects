@@ -193,7 +193,7 @@ By category, **Electronics earns the most profit (0.53M)**, then **Furniture (0.
 
 ### 2. Product Analysis
 
-<img src="images/02_Product_Analysis.png" alt="Product Analysis" width="100%">
+<img src="images/Product%20Analysis.png" alt="Product Analysis" width="100%">
 
 **KPI cards:** Total Products · Total Category · Total Quantity Sold · ASP · Total Cost · Loss Making Products · Loss Status
 **Charts:** Category by Total Revenue · Sub-Category by Total Profit · Top 10 Products by Net Revenue · Loss-Making Products
@@ -209,7 +209,7 @@ One product dominates: **Laptop Pro 14 delivers 1.99M net revenue, about 44% of 
 
 ### 3. Customer and Regional Analysis
 
-<img src="images/03_Customer_Regional_Analysis.png" alt="Customer and Regional Analysis" width="100%">
+<img src="images/Customer%20%26%20Regional.png" alt="Customer and Regional Analysis" width="100%">
 
 **KPI cards:** Total Customers · Repeat Customers · AOV
 **Charts:** Top 10 Customers by Net Revenue · State by Net Revenue · Top 10 Cities by Net Revenue · Region by Net Revenue
@@ -225,7 +225,7 @@ Geographically, **Delhi leads with 0.64M**, followed by **Bihar (0.57M)** and **
 
 ### 4. Sales Channel Analysis
 
-<img src="images/04_Sales_Channel_Analysis.png" alt="Sales Channel Analysis" width="100%">
+<img src="images/Sales%20Channel.png" alt="Sales Channel Analysis" width="100%">
 
 **KPI cards:** Online Sales · Store Sales · Marketplace Sales · Net Revenue
 **Charts:** Sales Channel Net Revenue · Channel Sales % · Total Profit by Sales Channel · Channel vs Payment Method
